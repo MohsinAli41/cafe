@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Cup</title>
+</head>
+<style>
+    /* TABLET RESPONSIVE */
+
+    @media screen and (max-width: 900px) {
+
+        /* HEADER */
+
+        header {
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        header img {
+            width: 200px;
+            height: auto;
+        }
+
+        header ul {
+            margin-left: 10px;
+            word-spacing: 10px;
+            font-size: 12px;
+        }
+
+        header button {
+            margin-left: 10px;
+            width: 130px;
+            padding: 10px;
+        }
+
+        /* HERO SECTION */
+
+        #o-header {
+            height: auto;
+            flex-direction: column;
+        }
+
+        #shadow {
+            width: 100%;
+            box-shadow: none;
+        }
+
+        #shadow h1 {
+            font-size: 55px;
+        }
+
+        #d {
+            width: 100%;
+            margin: 0;
+        }
+
+        #d img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* FEATURED DRINKS */
+
+        .water {
+            flex-direction: column;
+            margin-top: 40px;
+        }
+
+        #drink {
+            margin-left: 25px;
+        }
+
+        #pu {
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        #pu img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* OUR STORY */
+
+        #drin {
+            width: 100%;
+            height: auto;
+            flex-direction: column;
+        }
+
+        .so {
+            margin: 40px 25px;
+        }
+
+        #jo {
+            margin: 20px;
+        }
+
+        #jo img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* SECOND HERO */
+
+        #o-heade {
+            height: auto;
+            flex-direction: column;
+        }
+
+        #shado {
+            margin-top: 30px;
+        }
+
+        #shado h1 {
+            font-size: 45px;
+        }
+
+    }
+
+
+    /* MOBILE RESPONSIVE */
+
+    @media screen and (max-width: 600px) {
+
+        /* HEADER */
+
+        header {
+            flex-wrap: wrap;
+            padding: 10px;
+        }
+
+        header img {
+            width: 145px;
+            height: auto;
+        }
+
+        header ul {
+            width: 100%;
+            margin: 10px 0;
+            font-size: 11px;
+            word-spacing: 8px;
+        }
+
+        header button {
+            width: 120px;
+            height: 40px;
+            padding: 5px;
+            margin: 5px auto;
+            font-size: 11px;
+        }
+
+        /* HERO */
+
+        #o-header {
+            height: auto;
+        }
+
+        #shadow h1 {
+            font-size: 38px;
+            margin: 20px;
+        }
+
+        #shadow p {
+            margin: 20px;
+            font-size: 14px;
+        }
+
+        section button {
+            width: 115px;
+            font-size: 10px;
+        }
+
+        #firstbutton {
+            margin-left: 20px;
+        }
+
+        /* DRINKS */
+
+        #drink {
+            margin-left: 15px;
+        }
+
+        #drink h2 {
+            font-size: 38px;
+        }
+
+        #drink p {
+            margin-left: 5px;
+            font-size: 13px;
+        }
+
+        #drink button {
+            margin-top: 30px;
+        }
+
+        #pu {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        #pu>div {
+            width: 90%;
+        }
+
+        #pu img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* OUR STORY */
+
+        #drin {
+            margin-top: 30px;
+        }
+
+        .so {
+            margin: 25px 15px;
+        }
+
+        .so h2 {
+            font-size: 29px;
+        }
+
+        .so p {
+            font-size: 13px;
+            margin: 15px 0;
+        }
+
+        .so button {
+            width: 190px;
+        }
+
+        #jo {
+            margin: 10px;
+        }
+
+        #jo img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* SECOND HERO */
+
+        #o-heade {
+            height: auto;
+        }
+
+        #shado {
+            margin: 25px 10px;
+        }
+
+        #shado h1 {
+            font-size: 34px;
+            margin: 20px;
+        }
+
+        #shado p {
+            margin: 20px;
+        }
+
+        #o-heade #d img {
+            width: 100%;
+            height: auto;
+        }
+
+    }
+
+    @import url('https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&family=Alfa+Slab+One&family=Anton&family=Baloo+Bhai+2:wght@400..800&family=Bitcount+Ink:wght@100..900&family=Bpmf+Huninn&family=Bungee+Spice&family=Honk:MORF@15&family=Isometra&family=Kumar+One&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Matemasie&family=Mea+Culpa&family=Micro+5+Charted&family=Noto+Sans+Coptic&family=Original+Surfer&family=Playwrite+CU+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&family=Alfa+Slab+One&family=Anton&family=Baloo+Bhai+2:wght@400..800&family=Bitcount+Ink:wght@100..900&family=Bpmf+Huninn&family=Bungee+Spice&family=Goldman:wght@400;700&family=Honk:MORF@15&family=Isometra&family=Kumar+One&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Matemasie&family=Mea+Culpa&family=Micro+5+Charted&family=Noto+Sans+Coptic&family=Original+Surfer&family=Playwrite+CU+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+    header {
+        display: flex;
+        width: 100%;
+        position: sticky;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        box-sizing: border-box;
+        background-color: rgb(247, 243, 244);
+        margin: 0;
+    }
+
+    header:first-child {
+        margin: 23px;
+    }
+
+    header ul {
+        justify-content: center;
+        text-align: center;
+        word-spacing: 20px;
+        margin-left: 179px;
+        font-size: 13px;
+        margin-top: 32px;
+    }
+
+    header button {
+        border-radius: 48px;
+        background-color: #be1d1d;
+        padding: 21px;
+        margin-left: 177px;
+        height: 48px;
+        color: aliceblue;
+        width: 160px;
+        margin-top: 10px;
+        border-color: #ea1111;
+        border: 1px solid red;
+    }
+
+    header button:hover {
+        background-color: #500707;
+    }
+
+    #o-header {
+        justify-content: center;
+        justify-content: center;
+        display: flex;
+        height: 600px;
+        /* width: 100vh; */
+        /* flex-direction: column; */
+        background-color: #fff1ff;
+        justify-content: center;
+        margin-top: -12px;
+    }
+
+    #o-header div {
+        box-sizing: border-box;
+        border: 1px solid #f6f0f0;
+
+    }
+
+    section h1 {
+        font-size: 74px;
+        color: #432d2d;
+        word-spacing: -6px;
+        letter-spacing: -1px;
+        margin: 35px;
+
+
+    }
+
+    section p {
+        justify-content: center;
+        color: #3a1e1e;
+        margin: 49px;
+        word-spacing: 3px;
+
+    }
+
+    section button {
+        height: 45px;
+        width: 132px;
+        border-radius: 5px;
+        border-color: #e92020;
+        margin: -4px;
+        margin-left: 23px;
+        gap: 23px;
+        margin-left: 12px;
+        border: 1px solid #af2727;
+        /* background-color: #500707; */
+
+    }
+
+    #firstbutton {
+        background-color: #ea1111;
+        margin-left: 55px;
+    }
+
+
+
+    #firstbutton:hover {
+        background-color: #be1616;
+    }
+
+    #secondbutton:hover {
+        background-color: #a51b1b;
+    }
+
+    #shadow {
+        box-shadow: 147px 0px 190px #fff1ff;
+        z-index: 2;
+        position: relative;
+
+
+    }
+
+    #drink {
+        /* border: 2px solid black; */
+
+    }
+
+    .water {
+        display: flex;
+        margin-top: 102px;
+
+    }
+
+    #pu {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        /* margin-right: 23px; */
+
+    }
+
+    #pu p {
+        margin-top: -13px;
+        opacity: 0.6;
+        font-size: 15px;
+
+    }
+
+    #pu {
+        transition: transform 0.3s ease;
+    }
+
+    #pu:hover {
+        transform: scale(1.1);
+    }
+
+    #drink {
+        margin-left: 60px;
+        justify-content: left;
+
+    }
+
+    #drink p {
+
+        margin-bottom: -53px;
+        font-size: 12px;
+        margin-left: 10px;
+
+    }
+
+    #drink h2 {
+        font-size: 54px;
+        color: #3a1e1e;
+
+
+    }
+
+    #drink button {
+        margin-top: 61px;
+        border-radius: 63px;
+        border-color: #500707;
+        border: 1px solid #500707;
+        color: red;
+        width: 220px;
+        background-color: white;
+    }
+
+    #drin:first-child {
+
+        margin-bottom: -53px;
+        font-size: 12px;
+        margin-left: 10px;
+        /* color: gold; */
+    }
+
+    #drin {
+        margin-top: 55px;
+        /* margin-left: 38px; */
+        box-sizing: border-box;
+        border: 2px solid black;
+        background-color: #141310;
+        ;
+        height: 97vh;
+        width: 100vw;
+        display: flex;
+    }
+
+    #drin h1 {
+        font-size: 12px;
+        color: #e1cc5d;
+
+    }
+
+    .so {
+        margin-top: 88px;
+        margin-left: 77px;
+
+    }
+
+    #jo {
+        margin: 66px;
+    }
+
+    .so h1 {
+        font-family: "Noto Sans Coptic", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    .so h2 {
+        font-family: "Goldman", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        font-size: 40px;
+        color: #f6f0f0;
+        font-weight: 23px;
+    }
+
+    .so p {
+        color: #ece6e6;
+        font-size: 14px;
+        /* opacity: 0.6; */
+        word-spacing: 2px;
+        opacity: 0.8;
+        letter-spacing: 1px;
+    }
+
+    .so h4 {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 22px;
+        color: white;
+
+    }
+
+    .so button {
+        height: 53px;
+        width: 239px;
+        background-color: #cd3434;
+        border-radius: 61px;
+
+    }
+
+    #o-heade {
+        justify-content: center;
+        justify-content: center;
+        display: flex;
+        height: 600px;
+        /* width: 100vh; */
+        /* flex-direction: column; */
+        background-color: #fff1ff;
+        justify-content: center;
+        margin-top: -12px;
+    }
+
+    #o-heade div {
+        box-sizing: border-box;
+        border: 1px solid #f6f0f0;
+
+    }
+
+    #shado {
+        box-shadow: 115px 83px 106px #fff1ff;
+        z-index: 2;
+        position: relative;
+        margin-top: 99px;
+    }
+
+    #shado h1 {
+        font-size: 60px;
+        color: #432d2d;
+        word-spacing: -6px;
+        letter-spacing: -1px;
+        margin: 35px;
+        margin-top: -40px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    #shado button {
+        background-color: #a51b1b;
+    }
+
+    #d {
+        margin-right: -16px;
+    }
+</style>
+
+<body>
+    <header>
+        <a target="_blank" href=""><img src="d.webp" height="80px" width="300px" alt=""></a>
+        <ul>
+            ABOUT
+            MENU
+            FRANCHING
+            STORE LOCATER
+            CAREERS
+        </ul>
+        <button>ORDER ONLINE</button>
+    </header>
+    <section id="o-header">
+        <div id="shadow">
+            <h1>
+                Make every
+                moment
+                a little better.
+            </h1>
+            <p>Our expertly crafted coffee, delicious food, and warm, welcoming cafés across Pakistan are here for you.
+            </p>
+            <a target="_blank" href=""> <button id="firstbutton">EXPLORE MENUE </button></a>
+            <a target="_blank" href=""> <button id="secondbutton">FIND A CAFE</button></a>
+        </div>
+        <div id="d"
+            class="elementor-element elementor-element-a901c101 sc-hero-photo elementor-widget elementor-widget-image"
+            data-id="a901c101" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+            <img fetchpriority="high" decoding="async" width="727" height="600"
+                src="https://secondcup.pk/wp-content/uploads/2026/12/Second-Cup-Pakistan-–-Pink-blended-drink.jpg"
+                class="attachment-full size-full wp-image-554"
+                alt="A guest in a pink shirt enjoying a chilled drink from a Second Cup café."
+                srcset="https://secondcup.pk/wp-content/uploads/2026/12/Second-Cup-Pakistan-–-Pink-blended-drink.jpg 1227w, https://secondcup.pk/wp-content/uploads/2026/12/Second-Cup-Pakistan-–-Pink-blended-drink-300x232.jpg 300w, https://secondcup.pk/wp-content/uploads/2026/12/Second-Cup-Pakistan-–-Pink-blended-drink-1024x793.jpg 1024w, https://secondcup.pk/wp-content/uploads/2026/12/Second-Cup-Pakistan-–-Pink-blended-drink-768x595.jpg 768w"
+                sizes="(max-width: 1227px) 100vw, 1227px">
+        </div>
+    </section>
+    <section class="water">
+        <div id="drink">
+            <p>Featured drinks</p>
+            <h2>Sip into
+                something
+                special.</h2>
+            <p>Discover our handpicked seasonal favourites, crafted to delight.</p>
+            <a href=""><button>VIEW FULL MENU</button></a>
+        </div>
+        <div id="pu">
+            <div>
+                <a href=""><img src="a.webp" height="300px" width="250px" alt=""></a>
+                <h4>caramello careeto</h4>
+                <p>Discover our handpicked seasonal favourites, crafted to delight.</p>
+            </div>
+            <div>
+                <a href=""><img src="b.webp" height="300px" width="250px" alt=""></a>
+                <h4>caramello careeto</h4>
+                <p>Discover our handpicked seasonal favourites, crafted to delight.</p>
+            </div>
+            <div>
+                <a href=""><img src="c.webp" height="300px" width="250px" alt=""></a>
+                <h4>caramello careeto</h4>
+                <p>Discover our handpicked seasonal favourites, crafted to delight.</p>
+            </div>
+        </div>
+    </section>
+    <div id="drin">
+        <div class="so">
+            <h1>OUR STORY</h1>
+            <h2>Brewing moments Building connections.</h2>
+            <p>Since 1975, Second Cup has been more than just coffee. We're a place where great taste, warm service and
+                meaningful moments come together.</p>
+            <p>Second Cup is a premium coffee café brand from Canada, with a strong
+                presence in Pakistan. We deliver a premium brand experience in 18+ cities nationwide</p>
+            <h4>Your Second Cup. Your Moment.</h4>
+            <a href=""><button>DISCOVER YOUR STORY</button></a>
+        </div>
+        <div id="jo"><img src="story.webp" height="450px" width="650px"></div>
+
+    </div>
+    <section id="o-heade">
+        <div id="shado">
+            <p>Perfect together</p>
+            <h1>
+                Great Coffee.
+                Better Together.
+            </h1>
+            <p>Thoughtfully paired flavours that complement your favourite brews and satisfying bites.
+            </p>
+            <a target="_blank" href=""> <button id="firstbutton">EXPLORE MENUE </button></a>
+
+        </div>
+        <div id="d">
+            <img src="https://secondcup.pk/wp-content/uploads/2026/10/Updated-Pairing.png " width="727" height="600">
+        </div>
+</body>
+
+</html>
